@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Игрушка</title>
+    <style>
+        body {front-family: Arial, sans-serif; text-align: center; margin-top: 50px}
+        #start {front-size: 24px; padding: 20px 40px; background-color: green; border: none; border-radius: 10px; cursor: pounter;}
+        #score {front-size: 20px; margin-top: 20px;}
+    </style>
+</head>
+<body>
+    <h1>Моя игра: Нажимай на кнопку!</h1>
+    <button id="start">Нажми меня</button>
+    <div id="score">Очки: 0</div>
+
+    <script>
+        let score = 0;
+        const button = document.getElementById("start");
+        const scoreDisplay = document.getElementById("score");
+
+        button.onclick = function() {score++; scoreDisplay.innerText = "Очки: " + score;};
+    </script>
+</body>
+</html>
